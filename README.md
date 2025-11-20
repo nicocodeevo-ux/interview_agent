@@ -1,141 +1,121 @@
-# 🚀 Welcome to Z.ai Code Scaffold
+# Interview Agent
 
-A modern, production-ready web application scaffold powered by cutting-edge technologies, designed to accelerate your development with [Z.ai](https://chat.z.ai)'s AI-powered coding assistance.
+A robust and modern web application for interview preparation, powered by cutting-edge technologies. This project is designed to assist with various aspects of the interview process, including CV generation, cover letter generation, LinkedIn scraping, salary analysis, and AI assistant functionalities.
 
-## ✨ Technology Stack
+## ✨ Features
 
-This scaffold provides a robust foundation built with:
+*   **CV Generation:** Generate professional CVs.
+*   **Cover Letter Generation:** Create tailored cover letters.
+*   **LinkedIn Scraping:** Extract information from LinkedIn profiles.
+*   **Salary Analysis:** Analyze salary data for informed decisions.
+*   **AI Assistant:** Utilize AI-powered assistance for interview preparation.
+*   **Document Import:** Import documents for processing and analysis.
+*   **Interview Questions:** Generate and practice common interview questions.
 
-### �� Core Framework
-- **⚡ Next.js 15** - The React framework for production with App Router
-- **📘 TypeScript 5** - Type-safe JavaScript for better developer experience
-- **🎨 Tailwind CSS 4** - Utility-first CSS framework for rapid UI development
+## 🎯 Technology Stack
 
-### 🧩 UI Components & Styling
-- **🧩 shadcn/ui** - High-quality, accessible components built on Radix UI
-- **🎯 Lucide React** - Beautiful & consistent icon library
-- **🌈 Framer Motion** - Production-ready motion library for React
-- **🎨 Next Themes** - Perfect dark mode in 2 lines of code
+This application is built with a modern and efficient technology stack:
 
-### 📋 Forms & Validation
-- **🎣 React Hook Form** - Performant forms with easy validation
-- **✅ Zod** - TypeScript-first schema validation
+### Core Framework
+*   **Next.js 15:** The React framework for production with App Router.
+*   **TypeScript 5:** Type-safe JavaScript for better developer experience.
+*   **Tailwind CSS 4:** Utility-first CSS framework for rapid UI development.
 
-### 🔄 State Management & Data Fetching
-- **🐻 Zustand** - Simple, scalable state management
-- **🔄 TanStack Query** - Powerful data synchronization for React
-- **🌐 Axios** - Promise-based HTTP client
+### UI Components & Styling
+*   **shadcn/ui:** High-quality, accessible components built on Radix UI.
+*   **Lucide React:** Beautiful & consistent icon library.
+*   **Framer Motion:** Production-ready motion library for React.
+*   **Next Themes:** For perfect dark mode integration.
 
-### 🗄️ Database & Backend
-- **🗄️ Prisma** - Next-generation Node.js and TypeScript ORM
-- **🔐 NextAuth.js** - Complete open-source authentication solution
+### Forms & Validation
+*   **React Hook Form:** Performant forms with easy validation.
+*   **Zod:** TypeScript-first schema validation.
 
-### 🎨 Advanced UI Features
-- **📊 TanStack Table** - Headless UI for building tables and datagrids
-- **🖱️ DND Kit** - Modern drag and drop toolkit for React
-- **📊 Recharts** - Redefined chart library built with React and D3
-- **🖼️ Sharp** - High performance image processing
+### State Management & Data Fetching
+*   **Zustand:** Simple, scalable state management.
+*   **TanStack Query:** Powerful data synchronization for React.
+*   **Axios:** Promise-based HTTP client for API requests.
 
-### 🌍 Internationalization & Utilities
-- **🌍 Next Intl** - Internationalization library for Next.js
-- **📅 Date-fns** - Modern JavaScript date utility library
-- **🪝 ReactUse** - Collection of essential React hooks for modern development
+### Database & Backend
+*   **Prisma:** Next-generation Node.js and TypeScript ORM.
+*   **NextAuth.js:** Complete open-source authentication solution.
 
-## 🎯 Why This Scaffold?
+### Advanced UI Features
+*   **TanStack Table:** Headless UI for building tables and datagrids.
+*   **DND Kit:** Modern drag and drop toolkit for React.
+*   **Recharts:** Redefined chart library built with React and D3.
+*   **Sharp:** High performance image processing.
 
-- **🏎️ Fast Development** - Pre-configured tooling and best practices
-- **🎨 Beautiful UI** - Complete shadcn/ui component library with advanced interactions
-- **🔒 Type Safety** - Full TypeScript configuration with Zod validation
-- **📱 Responsive** - Mobile-first design principles with smooth animations
-- **🗄️ Database Ready** - Prisma ORM configured for rapid backend development
-- **🔐 Auth Included** - NextAuth.js for secure authentication flows
-- **�� Data Visualization** - Charts, tables, and drag-and-drop functionality
-- **🌍 i18n Ready** - Multi-language support with Next Intl
-- **🚀 Production Ready** - Optimized build and deployment settings
-- **🤖 AI-Friendly** - Structured codebase perfect for AI assistance
+### Internationalization & Utilities
+*   **Next Intl:** Internationalization library for Next.js.
+*   **Date-fns:** Modern JavaScript date utility library.
+*   **ReactUse:** Collection of essential React hooks for modern development.
 
 ## 🚀 Quick Start
 
-```bash
-# Install dependencies
-npm install
+To get your development environment up and running:
 
-# Start development server
-npm run dev
+1.  **Clone the repository:**
+    ```bash
+    git clone https://github.com/nicocodeevo-ux/interview_agent.git
+    cd interview_agent
+    ```
 
-# Build for production
-npm run build
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
 
-# Start production server
-npm start
-```
+3.  **Set up environment variables:**
+    Create a `.env.local` file in the root of your project and add necessary environment variables (e.g., database connection strings, API keys).
 
-Open [http://localhost:3000](http://localhost:3000) to see your application running.
+4.  **Database Setup (with Prisma):**
+    ```bash
+    npx prisma migrate dev --name init
+    npx prisma db seed # If you have seed data
+    ```
 
-## 🤖 Powered by Z.ai
+5.  **Start the development server:**
+    ```bash
+    npm run dev
+    ```
 
-This scaffold is optimized for use with [Z.ai](https://chat.z.ai) - your AI assistant for:
-
-- **💻 Code Generation** - Generate components, pages, and features instantly
-- **🎨 UI Development** - Create beautiful interfaces with AI assistance  
-- **🔧 Bug Fixing** - Identify and resolve issues with intelligent suggestions
-- **📝 Documentation** - Auto-generate comprehensive documentation
-- **🚀 Optimization** - Performance improvements and best practices
-
-Ready to build something amazing? Start chatting with Z.ai at [chat.z.ai](https://chat.z.ai) and experience the future of AI-powered development!
+    Open [http://localhost:3000](http://localhost:3000) in your browser to see the application.
 
 ## 📁 Project Structure
 
 ```
 src/
-├── app/                 # Next.js App Router pages
+├── app/                 # Next.js App Router pages and API routes
+│   ├── api/             # Backend API routes
+│   │   ├── anschreiben/ # API for cover letter generation
+│   │   ├── assistant/   # API for AI assistant
+│   │   ├── cv/          # API for CV generation
+│   │   ├── import/      # API for document import
+│   │   ├── interview/   # API for interview questions
+│   │   ├── linkedin/    # API for LinkedIn scraping
+│   │   ├── profile/     # API for user profiles
+│   │   └── salary/      # API for salary analysis
+│   ├── globals.css      # Global styles
+│   ├── layout.tsx       # Root layout
+│   └── page.tsx         # Root page
 ├── components/          # Reusable React components
 │   └── ui/             # shadcn/ui components
 ├── hooks/              # Custom React hooks
-└── lib/                # Utility functions and configurations
+└── lib/                # Utility functions and configurations (e.g., database connection)
 ```
 
-## 🎨 Available Features & Components
+## 🤝 Contributing
 
-This scaffold includes a comprehensive set of modern web development tools:
+Contributions are welcome! Please follow these steps to contribute:
 
-### 🧩 UI Components (shadcn/ui)
-- **Layout**: Card, Separator, Aspect Ratio, Resizable Panels
-- **Forms**: Input, Textarea, Select, Checkbox, Radio Group, Switch
-- **Feedback**: Alert, Toast (Sonner), Progress, Skeleton
-- **Navigation**: Breadcrumb, Menubar, Navigation Menu, Pagination
-- **Overlay**: Dialog, Sheet, Popover, Tooltip, Hover Card
-- **Data Display**: Badge, Avatar, Calendar
+1.  Fork the repository.
+2.  Create a new branch (`git checkout -b feature/your-feature-name`).
+3.  Make your changes.
+4.  Commit your changes (`git commit -m 'Add new feature'`).
+5.  Push to the branch (`git push origin feature/your-feature-name`).
+6.  Open a Pull Request.
 
-### 📊 Advanced Data Features
-- **Tables**: Powerful data tables with sorting, filtering, pagination (TanStack Table)
-- **Charts**: Beautiful visualizations with Recharts
-- **Forms**: Type-safe forms with React Hook Form + Zod validation
+## 📝 License
 
-### 🎨 Interactive Features
-- **Animations**: Smooth micro-interactions with Framer Motion
-- **Drag & Drop**: Modern drag-and-drop functionality with DND Kit
-- **Theme Switching**: Built-in dark/light mode support
-
-### 🔐 Backend Integration
-- **Authentication**: Ready-to-use auth flows with NextAuth.js
-- **Database**: Type-safe database operations with Prisma
-- **API Client**: HTTP requests with Axios + TanStack Query
-- **State Management**: Simple and scalable with Zustand
-
-### 🌍 Production Features
-- **Internationalization**: Multi-language support with Next Intl
-- **Image Optimization**: Automatic image processing with Sharp
-- **Type Safety**: End-to-end TypeScript with Zod validation
-- **Essential Hooks**: 100+ useful React hooks with ReactUse for common patterns
-
-## �� Get Started with Z.ai
-
-1. **Clone this scaffold** to jumpstart your project
-2. **Visit [chat.z.ai](https://chat.z.ai)** to access your AI coding assistant
-3. **Start building** with intelligent code generation and assistance
-4. **Deploy with confidence** using the production-ready setup
-
----
-
-Built with ❤️ for the developer community. Supercharged by [Z.ai](https://chat.z.ai) 🚀
+This project is licensed under the MIT License. See the `LICENSE` file for details.
